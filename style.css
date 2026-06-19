@@ -1,0 +1,364 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+
+    background:url("her-photo.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+/* Dark Overlay */
+
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+    z-index:-1;
+}
+
+/* Pages */
+
+section{
+    position:absolute;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    animation:fadeIn 1s ease;
+}
+
+/* Hidden Pages */
+
+#loginPage,
+#apologyPage,
+#forgivePage,
+#thankYouPage{
+    display:none;
+}
+
+/* Glass Card */
+
+.glassCard{
+
+    width:90%;
+    max-width:750px;
+
+    padding:40px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:30px;
+
+    box-shadow:0 10px 40px rgba(0,0,0,.35);
+}
+
+.loginCard{
+    max-width:400px;
+}
+
+.apologyCard{
+    max-width:850px;
+}
+
+/* Headings */
+
+h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Inputs */
+
+input{
+    width:100%;
+
+    padding:14px;
+
+    margin:10px 0;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+}
+
+/* Buttons */
+
+button{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    margin-top:15px;
+
+    font-size:16px;
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Voice Button */
+
+#voiceBtn{
+    background:#ffd6e0;
+}
+
+/* Typing Text */
+
+#typingText{
+    min-height:260px;
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+/* ===================== */
+/* FORGIVE PAGE BUTTONS */
+/* ===================== */
+
+.buttonArea{
+
+    position:relative;
+
+    width:100%;
+
+    height:250px;
+
+    margin-top:35px;
+}
+
+#yesBtn{
+
+    position:absolute;
+
+    left:20%;
+
+    top:0;
+
+    font-size:18px;
+
+    padding:15px 35px;
+}
+
+#noBtn{
+
+    position:absolute;
+
+    left:60%;
+
+    top:0;
+
+    font-size:18px;
+
+    padding:15px 35px;
+
+    transition:.15s linear;
+}
+
+/* Floating Hearts */
+
+#hearts span{
+
+    position:absolute;
+
+    bottom:-100px;
+
+    animation:floatUp linear infinite;
+}
+
+/* Floating Sorry Shruti */
+
+#sorryText span{
+
+    position:absolute;
+
+    bottom:-100px;
+
+    opacity:.35;
+
+    color:white;
+
+    font-weight:600;
+
+    animation:floatUp linear infinite;
+}
+
+/* Stars */
+
+#stars span{
+
+    position:absolute;
+
+    animation:twinkle 2s infinite;
+}
+
+/* ===================== */
+/* ANIMATIONS */
+/* ===================== */
+
+@keyframes floatUp{
+
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+@keyframes twinkle{
+
+    50%{
+        opacity:.2;
+    }
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+
+/* ===================== */
+/* TABLET */
+/* ===================== */
+
+@media(max-width:768px){
+
+    .glassCard{
+
+        width:95%;
+
+        padding:25px;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    p{
+        font-size:16px;
+    }
+
+    #typingText{
+        min-height:320px;
+        font-size:17px;
+    }
+
+    button{
+        width:auto;
+    }
+
+    .buttonArea{
+        height:280px;
+    }
+
+    #yesBtn{
+        left:10%;
+    }
+
+    #noBtn{
+        left:55%;
+    }
+}
+
+/* ===================== */
+/* MOBILE */
+/* ===================== */
+
+@media(max-width:480px){
+
+    h1{
+        font-size:24px;
+    }
+
+    h2{
+        font-size:20px;
+    }
+
+    p{
+        font-size:15px;
+    }
+
+    #typingText{
+        font-size:15px;
+    }
+
+    .glassCard{
+        padding:20px;
+    }
+
+    .buttonArea{
+        height:320px;
+    }
+
+    #yesBtn{
+        left:5%;
+    }
+
+    #noBtn{
+        left:55%;
+    }
+
+    button{
+        padding:12px 20px;
+        font-size:15px;
+    }
+}

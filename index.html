@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>For Shruti 🌸</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Music -->
+
+    <audio id="bgMusic" loop>
+        <source src="bg-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Voice Note -->
+
+    <audio id="voiceNote">
+        <source src="voice-note.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Effects -->
+
+    <div id="hearts"></div>
+
+    <div id="stars"></div>
+
+    <div id="sorryText"></div>
+
+    <!-- WELCOME PAGE -->
+
+    <section id="welcomePage">
+
+        <div class="glassCard">
+
+            <h1>Hi Shruti 🌸</h1>
+
+            <p>
+
+                There's something I wanted to say.
+
+                <br><br>
+
+                Not through a chat.
+
+                <br>
+
+                Not through a call.
+
+                <br><br>
+
+                So I made this.
+
+            </p>
+
+            <button onclick="showLogin()">
+
+                Continue →
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- LOGIN PAGE -->
+
+    <section id="loginPage">
+
+        <div class="glassCard loginCard">
+
+            <h2>A Message For You</h2>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Email">
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password">
+
+            <button onclick="login()">
+
+                Enter
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- APOLOGY PAGE -->
+
+    <section id="apologyPage">
+
+        <div class="glassCard apologyCard">
+
+            <h1>Dear Shruti 🌸</h1>
+
+            <p id="typingText"></p>
+
+            <button
+                id="voiceBtn"
+                onclick="playVoice()">
+
+                🎙 Click Here To Hear What I Want To Say
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FORGIVE PAGE -->
+
+    <section id="forgivePage">
+
+        <div class="glassCard">
+
+            <h1>Can You Forgive Me? 🌸</h1>
+
+            <p>
+
+                I genuinely wanted to apologize.
+
+                <br><br>
+
+                No pressure.
+
+                <br>
+
+                Just honesty.
+
+            </p>
+
+            <div class="buttonArea">
+
+                <button id="yesBtn">
+
+                    Yes 😊
+
+                </button>
+
+                <button id="noBtn">
+
+                    No 😒
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- THANK YOU PAGE -->
+
+    <section id="thankYouPage">
+
+        <div class="glassCard">
+
+            <h1>Thank You ❤️</h1>
+
+            <p>
+
+                Thank you for reading this.
+
+                <br><br>
+
+                No matter what happens,
+
+                I genuinely wish you happiness.
+
+                <br><br>
+
+                — Aditya
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
